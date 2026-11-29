@@ -107,7 +107,7 @@ It combines five years of crash records with government school locations and off
 
 ## Visualizations
 
-The full analysis is also available as a PDF: [SA Road Crash & School Safety Analysis (PDF)](reports/SA_Road_Crash_School_Safety_Analysis.pdf)
+The full analysis is also available as a PDF: [SA Road Crash & School Safety Analysis (PDF)](reports/SA%20Road%20Crash%20School%20Safety%20Analysis.pdf)
 
 ### Road crashes by hour of day
 ![Road crashes by hour of day](images/01_hourly_crash_pattern.png)
@@ -151,7 +151,7 @@ sa-road-crash-school-safety-analysis/
 │   ├── 04_top10_school_areas.png
 │   └── 05_severity_comparison.png
 └── reports/
-    └── SA_Road_Crash_School_Safety_Analysis.pdf
+    └── SA Road Crash School Safety Analysis.pdf
 ```
 
 ---
